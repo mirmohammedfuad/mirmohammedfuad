@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mir Mohammed Fuad 👋
 
-<!--
-**mirmohammedfuad/mirmohammedfuad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack & Mobile App Developer | AI Integration | BSc in CSE (Ongoing)**
 
-Here are some ideas to get you started:
+I build mobile and full-stack web applications with clean UI and practical AI integrations — and I document what I learn along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm working on
+- 📱 A mobile app, almost ready to launch
+- 🌐 Full-stack web projects with a strong frontend foundation
+- 🤖 AI Labs — experiments with AI-integrated features, workflows and prototypes
+
+## 🌱 Currently learning
+- Deeper full-stack engineering and system design
+- Shipping products end to end: build → launch → improve
+
+## 📫 Contact
+- Email: mirmohammedfuad.dev@gmail.com
+- Location: Dhaka, Bangladesh
+
+> Featured projects and case studies are being added here soon.
