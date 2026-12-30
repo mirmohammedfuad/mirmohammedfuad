@@ -32,10 +32,10 @@ HTML · CSS · JavaScript · TypeScript · React · Node.js · Python
 
 ## Contact
 
-- Email: mirmohammedfuad.dev@gmail.com
-- LinkedIn: https://www.linkedin.com/in/mirmohammedfuad
-- Fiverr: https://www.fiverr.com/mirmohammedfuad
-- Upwork: https://www.upwork.com/freelancers/~01bb19ebd79e60f702
+- Email: [mirmohammedfuad.dev@gmail.com](mailto:mirmohammedfuad.dev@gmail.com)
+- LinkedIn: [Mir Mohammed Fuad on LinkedIn](https://www.linkedin.com/in/mirmohammedfuad)
+- Fiverr: [Mir Mohammed Fuad on Fiverr](https://www.fiverr.com/mirmohammedfuad)
+- Upwork: [Mir Mohammed Fuad on Upwork](https://www.upwork.com/freelancers/~01bb19ebd79e60f702)
 - Location: Dhaka, Bangladesh
 
 Featured projects and case studies are being added here soon.
