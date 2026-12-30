@@ -2,12 +2,22 @@
 
 **Full-Stack & Mobile App Developer | AI Integration | BSc in CSE (Ongoing)**
 
-I build mobile and full-stack web applications with clean UI and practical AI integrations, and document what I learn along the way.
+I build mobile and full-stack web applications with clean interfaces and practical AI integrations, and I document what I learn along the way. I am based in Dhaka, Bangladesh, and open to freelance work and collaboration.
+
+## What I do
+
+- Full-stack web applications, from interface to server and database
+- Mobile app development, with a current app close to launch
+- AI integration: adding useful AI features, workflows and prototypes to existing products
+
+## Skills
+
+HTML · CSS · JavaScript · TypeScript · React · Node.js · Python
 
 ## Current work
 
 - A mobile app, almost ready to launch
-- Full-stack web projects with a strong frontend foundation
+- Full-stack web projects
 - AI Labs: experiments with AI-integrated features, workflows and prototypes
 
 ## Currently learning
