@@ -14,6 +14,11 @@ I build mobile and full-stack web applications with clean interfaces and practic
 
 HTML · CSS · JavaScript · TypeScript · React · Node.js · Python
 
+## Companies
+
+- **Mettle Code** — my software company, where I am Founder and Director
+- **Mir Travel Aviation** — my travel company, where I am Founder and CEO
+
 ## Current work
 
 - A mobile app, almost ready to launch
