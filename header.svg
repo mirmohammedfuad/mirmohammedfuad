@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320" role="img" aria-label="Mir Mohammed Fuad, Full-Stack and Mobile App Developer">
+<defs><radialGradient id="g" cx=".78" cy=".55" r=".75"><stop offset="0" stop-color="#0b5bd6"/><stop offset=".4" stop-color="#07327f"/><stop offset=".72" stop-color="#041a47"/><stop offset="1" stop-color="#020b24"/></radialGradient></defs>
+<rect width="1280" height="320" rx="14" fill="url(#g)"/>
+<g font-family="'Segoe UI',Inter,-apple-system,Roboto,Helvetica,Arial,sans-serif" fill="#fff">
+<text x="72" y="128" font-size="58" font-weight="700">Mir Mohammed Fuad</text>
+<text x="74" y="176" font-size="28" font-weight="600" fill="#6fd3ff">Full-Stack &amp; Mobile App Developer</text>
+<text x="74" y="226" font-size="21" fill="#c9dcfb">AI integration. BSc in CSE, ongoing.</text>
+<text x="74" y="256" font-size="21" fill="#c9dcfb">Founder &amp; Director, Mettle Code</text>
+</g>
+<rect x="838" y="54" width="376" height="212" rx="16" fill="#0a1d47" stroke="#2c5cae"/>
+<g font-family="Consolas,Menlo,'DejaVu Sans Mono',monospace" font-size="17" fill="#fff" xml:space="preserve">
+<text x="866" y="92"><tspan fill="#6fd3ff">const</tspan> app = <tspan fill="#6fd3ff">await</tspan> build({</text>
+<text x="886" y="122">web: <tspan fill="#ffd48a">"React"</tspan>,</text>
+<text x="886" y="152">mobile: <tspan fill="#ffd48a">"React Native"</tspan>,</text>
+<text x="886" y="182">api: <tspan fill="#ffd48a">"Node.js"</tspan>,</text>
+<text x="886" y="212">ai: <tspan fill="#6fd3ff">true</tspan></text>
+<text x="866" y="242">});</text>
+</g>
+</svg>
