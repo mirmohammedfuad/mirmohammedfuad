@@ -1,4 +1,4 @@
-# Mir Mohammed Fuad
+![Mir Mohammed Fuad, Full-Stack and Mobile App Developer](./header.svg)
 
 **Full-Stack & Mobile App Developer | AI Integration | BSc in CSE (Ongoing)**
 
@@ -6,22 +6,23 @@ I build mobile and full-stack web applications with clean interfaces and practic
 
 ## What I do
 
+- Mobile app development with React Native and Expo
 - Full-stack web applications, from interface to server and database
-- Mobile app development, with a current app close to launch
 - AI integration: adding useful AI features, workflows and prototypes to existing products
 
 ## Skills
 
-HTML · CSS · JavaScript · TypeScript · React · Node.js · Python
+React Native · Expo · React · TypeScript · JavaScript · Node.js · Python · HTML · CSS
 
 ## Companies
 
-- **Mettle Code** — my software company, where I am Founder and Director
-- **Mir Travel Aviation** — my travel company, where I am Founder and CEO
+- **Mettle Code**: my software company, where I am Founder and Director
+- **Mir Travel Aviation**: my travel company, where I am Founder and Director
+- **Mettle**: my animation and video channel, where I am Founder and Director
 
 ## Current work
 
-- A mobile app, almost ready to launch
+- Three mobile apps: one close to launch, two in development
 - Full-stack web projects
 - AI Labs: experiments with AI-integrated features, workflows and prototypes
 
